@@ -23,69 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:billetweb-1492558:2026-11-28@events-tracker
-DTSTAMP:20261128T054543Z
-DTSTART;TZID=Europe/Paris:20261128T130000
-DTEND;TZID=Europe/Paris:20261128T150000
-SUMMARY:ESN Yoga class
-LOCATION:30 rue de Chazelles
-URL:https://www.billetweb.fr/esn-yoga-class6
-DESCRIPTION:Venue: 30 rue de Chazelles\nJoin us for a professionally taught
-  Yengar yoga class saturday 28 th of november at 12:00 in the center of Pa
- ris :)\n\nhttps://www.billetweb.fr/esn-yoga-class6
-END:VEVENT
-BEGIN:VEVENT
-UID:billetweb-1492563:2026-11-28@events-tracker
-DTSTAMP:20261128T054543Z
-DTSTART;TZID=Europe/Paris:20261128T130000
-DTEND;TZID=Europe/Paris:20261128T150000
-SUMMARY:ESN Yoga class
-LOCATION:30 rue de Chazelles
-URL:https://www.billetweb.fr/esn-yoga-class7
-DESCRIPTION:Venue: 30 rue de Chazelles\nJoin us for a professionally taught
-  Yengar yoga class saturday 28 th of november at 12:00 in the center of Pa
- ris :)\n\nhttps://www.billetweb.fr/esn-yoga-class7
-END:VEVENT
-BEGIN:VEVENT
-UID:billetweb-1501745:2026-11-28@events-tracker
-DTSTAMP:20261128T054543Z
-DTSTART;TZID=Europe/Paris:20261128T143000
-DTEND;TZID=Europe/Paris:20261128T163000
-SUMMARY:Musée de Cluny Visit
-LOCATION:28 Rue du Sommerard\, 75005 Paris
-URL:https://www.billetweb.fr/musee-de-cluny-visit
-DESCRIPTION:Venue: 28 Rue du Sommerard\, 75005 Paris\nVisit the Musée de C
- luny and discover the world's most iconic alchemist with ESN Paris! Locate
- d in the heart of the Latin Quarter and nearly as old as Paris\, the now-m
- useum has served as Roman baths\, as an abbey\, as a palace and even as st
- orage for the city’s sculptures. Nowadays\, it specialises in medieval h
- istory. We invite you to discover its temporary exhibition about the real 
- history of Nicolas Flamel\, a figure that has inspired our literature and 
- pop culture. The event is free for UE citizens between 16-25 years old. We
-  recommend the other visitors who don’t have their free entry to buy the
- ir ticket in advance at the official website: https://billetterie.musee-mo
- yenage.fr/fr/collection-permanente\n\nhttps://www.billetweb.fr/musee-de-cl
- uny-visit
-END:VEVENT
-BEGIN:VEVENT
-UID:eventbrite-2005302713397@events-tracker
-DTSTAMP:20261128T054543Z
-DTSTART;TZID=Europe/Paris:20261128T150000
-DTEND;TZID=Europe/Paris:20261128T170000
-SUMMARY:FREE WALKING TOUR: Les Passages Couverts - Special Christmas POSTPO
- NED - Free
-LOCATION:Place Colette\, Galerie du Théatre Français\, 75001 Paris
-URL:https://www.eventbrite.fr/e/free-walking-tour-les-passages-couverts-spe
- cial-christmas-postponed-tickets-2005302713397
-DESCRIPTION:Price: Free\nVenue: Place Colette\, Galerie du Théatre França
- is\, 75001 Paris\ntep into a world of elegance\, history\, and festive cha
- rm as we explore the legendary Passages Couverts of Paris\, beautifully de
- corated\n\nhttps://www.eventbrite.fr/e/free-walking-tour-les-passages-couv
- erts-special-christmas-postponed-tickets-2005302713397
-END:VEVENT
-BEGIN:VEVENT
 UID:billetweb-1500570:2026-11-29@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261129T093000
 DTEND;TZID=Europe/Paris:20261129T113000
 SUMMARY:Ice skating in Parisss
@@ -98,7 +37,7 @@ DESCRIPTION:Venue: 1 Allée Pierre de Coubertin\, 92600 Asnières-sur-Seine
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1501761:2026-11-29@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261129T160000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:Montmartre City Tour
@@ -118,7 +57,7 @@ DESCRIPTION:Venue: Abbesses\, Paris\, France\nESN Paris takes you to the Mo
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287205@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261202T230000
 DTEND;TZID=Europe/Paris:20261203T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -141,7 +80,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1506763:2026-12-03@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261203T184500
 DTEND;TZID=Europe/Paris:20261203T200000
 SUMMARY:Evening visit to the Hôtel Gaillard
@@ -158,7 +97,7 @@ DESCRIPTION:Venue: 1 Place du Général Catroux\, 75017 Paris\nJoin us for
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287236@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261204T230000
 DTEND;TZID=Europe/Paris:20261205T050000
 SUMMARY:Erasmus GoodBye Party - Free
@@ -179,7 +118,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Châtelet\nC’est la dernière. L
 END:VEVENT
 BEGIN:VEVENT
 UID:shotgun-601028@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261205T230000
 DTEND;TZID=Europe/Paris:20261206T050000
 SUMMARY:La + Grosse Soirée Reggaeton & Open Format Yoyo Palais Tokyo - fro
@@ -213,7 +152,7 @@ DESCRIPTION:Price: from 12.99 EUR\nVenue: YOYO\, Palais De Tokyo\, 13 Avenu
 END:VEVENT
 BEGIN:VEVENT
 UID:shotgun-620080@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261205T230000
 DTEND;TZID=Europe/Paris:20261206T053000
 SUMMARY:Erasmus Closing Party 2026 - Solum Pont Alexandre III - from 12.00 
@@ -244,7 +183,7 @@ DESCRIPTION:Price: from 12.00 EUR\nVenue: Solum\, Rive gauche\, Pont Alexan
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-290521@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261209T230000
 DTEND;TZID=Europe/Paris:20261210T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -267,7 +206,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285813@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261216T230000
 DTEND;TZID=Europe/Paris:20261217T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -287,7 +226,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nÇa commence à sentir la
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-290524@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261223T230000
 DTEND;TZID=Europe/Paris:20261224T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -304,7 +243,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUn aller simple pour Rio\
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14974@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20261230T230000
 DTEND;TZID=Europe/Paris:20261231T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -327,7 +266,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14238@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270106T230000
 DTEND;TZID=Europe/Paris:20270107T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -348,7 +287,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nVoyager à travers le mon
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287211@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270113T230000
 DTEND;TZID=Europe/Paris:20270114T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -371,7 +310,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14390@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270120T230000
 DTEND;TZID=Europe/Paris:20270121T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -394,7 +333,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285806@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270127T230000
 DTEND;TZID=Europe/Paris:20270128T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -410,7 +349,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nOlé ! Une soirée dédi
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-18@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270418T130000
 DTEND;TZID=Europe/Paris:20270418T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -438,7 +377,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-25@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270425T130000
 DTEND;TZID=Europe/Paris:20270425T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -466,7 +405,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-02@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270502T130000
 DTEND;TZID=Europe/Paris:20270502T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -494,7 +433,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-09@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270509T130000
 DTEND;TZID=Europe/Paris:20270509T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -522,7 +461,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-16@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270516T130000
 DTEND;TZID=Europe/Paris:20270516T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -550,7 +489,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-23@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270523T130000
 DTEND;TZID=Europe/Paris:20270523T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -578,7 +517,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-30@events-tracker
-DTSTAMP:20261128T054543Z
+DTSTAMP:20261129T054158Z
 DTSTART;TZID=Europe/Paris:20270530T130000
 DTEND;TZID=Europe/Paris:20270530T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
