@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:erasmusplace-287205@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261202T230000
 DTEND;TZID=Europe/Paris:20261203T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -47,7 +47,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1506763:2026-12-03@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261203T184500
 DTEND;TZID=Europe/Paris:20261203T200000
 SUMMARY:Evening visit to the Hôtel Gaillard
@@ -64,7 +64,7 @@ DESCRIPTION:Venue: 1 Place du Général Catroux\, 75017 Paris\nJoin us for
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287236@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261204T230000
 DTEND;TZID=Europe/Paris:20261205T050000
 SUMMARY:Erasmus GoodBye Party - Free
@@ -85,7 +85,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Châtelet\nC’est la dernière. L
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1510105:2026-12-05@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ESN Yoga class
@@ -97,7 +97,7 @@ DESCRIPTION:Venue: 30 rue de Chazelles\nJoin us for a professionally taught
 END:VEVENT
 BEGIN:VEVENT
 UID:shotgun-601028@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261205T230000
 DTEND;TZID=Europe/Paris:20261206T050000
 SUMMARY:La + Grosse Soirée Reggaeton & Open Format Yoyo Palais Tokyo - fro
@@ -131,7 +131,7 @@ DESCRIPTION:Price: from 12.99 EUR\nVenue: YOYO\, Palais De Tokyo\, 13 Avenu
 END:VEVENT
 BEGIN:VEVENT
 UID:shotgun-620080@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261205T230000
 DTEND;TZID=Europe/Paris:20261206T053000
 SUMMARY:Erasmus Closing Party 2026 - Solum Pont Alexandre III - from 12.00 
@@ -162,7 +162,7 @@ DESCRIPTION:Price: from 12.00 EUR\nVenue: Solum\, Rive gauche\, Pont Alexan
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-290521@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261209T230000
 DTEND;TZID=Europe/Paris:20261210T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -185,7 +185,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1509280:2026-12-11@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261211T183000
 DTEND;TZID=Europe/Paris:20261211T203000
 SUMMARY:Champs-Élysées Christmas Market
@@ -198,7 +198,7 @@ DESCRIPTION:Venue: Av. des Champs-Élysées\, 75008 Paris\nThe Champs-Élys
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1510106:2026-12-12@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ESN Yoga class
@@ -210,7 +210,7 @@ DESCRIPTION:Venue: 30 rue de Chazelles\nJoin us for a professionally taught
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1510107:2026-12-13@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261213T110000
 DTEND;TZID=Europe/Paris:20261213T130000
 SUMMARY:Ice skating in Parisss
@@ -224,26 +224,25 @@ DESCRIPTION:Venue: Patinoire des Courtilles: 1 boulevard Pierre de Couberti
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1509566:2026-12-16@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Christmas Windows Walk
-LOCATION:Printemps Haussmann\, Boulevard Haussmann\, Paris\, France
+LOCATION:Cour du Havre\, Paris\, France
 URL:https://www.billetweb.fr/christmas-windows-walk
-DESCRIPTION:Venue: Printemps Haussmann\, Boulevard Haussmann\, Paris\, Fran
- ce\nChristmas has arrived in Paris\, and the city's famous department stor
- es have unveiled their legendary holiday windows! Join us for an evening w
- alk along Boulevard Haussmann to discover the animated window displays of 
- Printemps and Galeries Lafayette\, and the giant Christmas tree under the 
- Galeries Lafayette dome. Along the way: festive vibes and a photo rally by
-  small teams! We will end the evening in a bar nearby for an afterwork. A 
- perfect way to meet other international students\, discover a true Parisia
- n tradition and get into the Christmas spirit before the holidays!\n\nhttp
- s://www.billetweb.fr/christmas-windows-walk
+DESCRIPTION:Venue: Cour du Havre\, Paris\, France\nJoin ESN Paris for an ev
+ ening Christmas Windows Photo Rallye through central Paris! You will team 
+ up in groups of three to explore festive holiday displays\, iconic landmar
+ ks\, and illuminated streets along a scenic walking route\, completing cre
+ ative photo challenges together before wrapping up at a pub. It is a great
+  way to meet fellow international students\, discover classic Paris spots 
+ lit up for winter\, and have fun with a little friendly competition. No sp
+ ecial photography gear is needed\, just a charged phone and your creativit
+ y.\n\nhttps://www.billetweb.fr/christmas-windows-walk
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285813@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261216T230000
 DTEND;TZID=Europe/Paris:20261217T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -263,7 +262,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nÇa commence à sentir la
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-290524@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261223T230000
 DTEND;TZID=Europe/Paris:20261224T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -280,7 +279,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUn aller simple pour Rio\
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14974@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20261230T230000
 DTEND;TZID=Europe/Paris:20261231T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -303,7 +302,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14238@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270106T230000
 DTEND;TZID=Europe/Paris:20270107T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -324,7 +323,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nVoyager à travers le mon
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287211@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270113T230000
 DTEND;TZID=Europe/Paris:20270114T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -347,7 +346,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14390@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270120T230000
 DTEND;TZID=Europe/Paris:20270121T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -370,7 +369,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285806@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270127T230000
 DTEND;TZID=Europe/Paris:20270128T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -386,7 +385,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nOlé ! Une soirée dédi
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-18@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270418T130000
 DTEND;TZID=Europe/Paris:20270418T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -414,7 +413,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-25@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270425T130000
 DTEND;TZID=Europe/Paris:20270425T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -442,7 +441,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-02@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270502T130000
 DTEND;TZID=Europe/Paris:20270502T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -470,7 +469,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-09@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270509T130000
 DTEND;TZID=Europe/Paris:20270509T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -498,7 +497,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-16@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270516T130000
 DTEND;TZID=Europe/Paris:20270516T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -526,7 +525,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-23@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270523T130000
 DTEND;TZID=Europe/Paris:20270523T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -554,7 +553,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-30@events-tracker
-DTSTAMP:20261201T060713Z
+DTSTAMP:20261202T054512Z
 DTSTART;TZID=Europe/Paris:20270530T130000
 DTEND;TZID=Europe/Paris:20270530T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
