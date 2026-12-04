@@ -1,24 +1,5 @@
 [
   {
-    "source": "billetweb",
-    "source_id": "1506763:2026-12-03",
-    "url": "https://www.billetweb.fr/evening-visit-to-the-hotel-gaillard",
-    "title": "Evening visit to the Hôtel Gaillard",
-    "city": "Paris",
-    "venue": "1 Place du Général Catroux, 75017 Paris",
-    "start_date": "2026-12-03",
-    "start_time": "18:45",
-    "end_date": "2026-12-03",
-    "end_time": "20:00",
-    "price_text": null,
-    "price_eur": null,
-    "is_free": null,
-    "categories": [],
-    "description": "Join us for a visit to the Hôtel Gaillard in the evening, during the Cité de l’Économie's monthly late opening. Located in the heart of Paris, the Hôtel Gaillard is a magnificent neo-Renaissance mansion built in the late 19th century. Once the private residence of a wealthy banker, it is now home to the Cité de l’Économie. Come and discover this remarkable building, its history and its architecture with other international students!",
-    "image": "https://www.billetweb.fr/event/150/1506763.jpg",
-    "remote_modified": null
-  },
-  {
     "source": "erasmusplace",
     "source_id": "287236",
     "url": "https://erasmusplace.com/region/paris/evenements/erasmus-goodbye-party/",
@@ -118,6 +99,25 @@
     "description": "Une soirée pour afficher tes couleurs ! nous te ramenons ton drapeau, porte-le fièrement et viens représenter ton pays parmi des dizaines d’autres. C’est la soirée parfaite pour rencontrer un maximum de monde de son pays. Que tu sois là pour faire la fête ou simplement échanger sur ta culture, tu trouveras toujours quelqu’un avec qui discuter... ou danser !KISS MY ERASMUS Une soirée Erasmus qui te fait découvrir les 4 coins du monde en quelques pas de danse et des \"Chupitos/shooter\" pour briser ta timidité. Tu pourras porter fièrement les couleurs de ton pays grâce aux drapeaux distribués dès l’entrée.Côté musique on reste électro, RNB, Reggaeton, Pop, Disco, cette soirée c’est la tienne !",
     "image": "https://erasmusplace.com/wp-content/uploads/2025/07/kiss-29.jpg",
     "remote_modified": "2026-10-17T11:53:57"
+  },
+  {
+    "source": "billetweb",
+    "source_id": "1511593:2026-12-10",
+    "url": "https://www.billetweb.fr/running-esn-night-run",
+    "title": "RUNNING ESN Night Run",
+    "city": "Paris",
+    "venue": "Place de l&#039;Hôtel-de-Ville, 75004 Paris",
+    "start_date": "2026-12-10",
+    "start_time": "20:15",
+    "end_date": null,
+    "end_time": null,
+    "price_text": null,
+    "price_eur": null,
+    "is_free": null,
+    "categories": [],
+    "description": "???? Thursday, December 10th – 7:15pm ???? Meeting point: Hôtel de Ville square ???? Run of about 6 km ???? Easy pace to chat and meet people, suitable for all levels ????️ Exact route shared in the WhatsApp group (https://linktr.ee/esnparis) ???? Light or reflective clothing recommended (night run!) ⚠️ For insurance reasons, the ESN card is MANDATORY",
+    "image": "https://www.billetweb.fr/event/150/1511593.jpg",
+    "remote_modified": null
   },
   {
     "source": "billetweb",
