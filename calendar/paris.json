@@ -1,46 +1,5 @@
 [
   {
-    "source": "erasmusplace",
-    "source_id": "287236",
-    "url": "https://erasmusplace.com/region/paris/evenements/erasmus-goodbye-party/",
-    "title": "Erasmus GoodBye Party",
-    "city": "Paris",
-    "venue": "Café Oz Châtelet",
-    "start_date": "2026-12-04",
-    "start_time": "23:00",
-    "end_date": null,
-    "end_time": "05:00",
-    "price_text": "Gratuit avant 00:30",
-    "price_eur": 0.0,
-    "is_free": true,
-    "categories": [
-      "gratuit",
-      "soirees"
-    ],
-    "description": "C’est la dernière. La soirée que personne ne veut vraiment vivre, mais que tout le monde attend. Celle où tu retrouves les visages que tu as croisés toute l’année. On danse, on rit, on s’enlace. On prend des photos qu’on regardera plus tard. L’ambiance est spéciale : plus douce, plus intense. Chaque moment compte, chaque musique réveille un souvenir. C’est une fête, oui. Mais c’est surtout une façon de se dire au revoir, ensemble!Une dernière danse avant que chacun reprenne sa route. Pas besoin d’en faire trop : juste être là, pour fermer ce chapitre comme il le mérite ! Vous allez nous manquer.....",
-    "image": "https://erasmusplace.com/wp-content/uploads/2026/04/event-site-internet-_-Billetweb-27.jpg",
-    "remote_modified": "2026-11-19T11:22:31"
-  },
-  {
-    "source": "billetweb",
-    "source_id": "1510105:2026-12-05",
-    "url": "https://www.billetweb.fr/esn-yoga-class8",
-    "title": "ESN Yoga class",
-    "city": "Paris",
-    "venue": "30 rue de Chazelles",
-    "start_date": "2026-12-05",
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "price_text": null,
-    "price_eur": null,
-    "is_free": null,
-    "categories": [],
-    "description": "Join us for a professionally taught Yengar yoga class saturday 5 of december at 12:00 in the center of Paris :)",
-    "image": "https://www.billetweb.fr/event/150/1510105.jpg",
-    "remote_modified": null
-  },
-  {
     "source": "shotgun",
     "source_id": "601028",
     "url": "https://shotgun.live/en/events/la-plus-grande-soiree-reggaeton-open-format-yoyo-05-decembre",
