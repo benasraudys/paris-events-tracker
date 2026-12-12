@@ -23,33 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:billetweb-1509280:2026-12-11@events-tracker
-DTSTAMP:20261211T055553Z
-DTSTART;TZID=Europe/Paris:20261211T183000
-DTEND;TZID=Europe/Paris:20261211T203000
-SUMMARY:Champs-Élysées Christmas Market
-LOCATION:Av. des Champs-Élysées\, 75008 Paris
-URL:https://www.billetweb.fr/champs-lysees-christmas-market
-DESCRIPTION:Venue: Av. des Champs-Élysées\, 75008 Paris\nThe Champs-Élys
- ées Christmas Market is returning after nearly ten years away. Join us to
-  experience the magic of Christmas on the most famous avenue in Paris!\n\n
- https://www.billetweb.fr/champs-lysees-christmas-market
-END:VEVENT
-BEGIN:VEVENT
-UID:billetweb-1510106:2026-12-12@events-tracker
-DTSTAMP:20261211T055553Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:ESN Yoga class
-LOCATION:30 rue de Chazelles
-URL:https://www.billetweb.fr/esn-yoga-class9
-DESCRIPTION:Venue: 30 rue de Chazelles\nJoin us for a professionally taught
-  Yengar yoga class saturday 12 of december at 12:00 in the center of Paris
-  :)\n\nhttps://www.billetweb.fr/esn-yoga-class9
-END:VEVENT
-BEGIN:VEVENT
 UID:billetweb-1513068:2026-12-12@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261212T150000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:FREE WALKING TOUR: Les Passages Couverts - Special Christmas
@@ -78,7 +53,7 @@ DESCRIPTION:Venue: Place Colette\, Rue Saint-Honoré\, Paris\, France\nCHRI
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1510107:2026-12-13@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261213T110000
 DTEND;TZID=Europe/Paris:20261213T130000
 SUMMARY:Ice skating in Parisss
@@ -92,7 +67,7 @@ DESCRIPTION:Venue: Patinoire des Courtilles: 1 boulevard Pierre de Couberti
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1509566:2026-12-16@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Christmas Windows Walk
@@ -110,7 +85,7 @@ DESCRIPTION:Venue: Cour du Havre\, Paris\, France\nJoin ESN Paris for an ev
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285813@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261216T230000
 DTEND;TZID=Europe/Paris:20261217T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -130,7 +105,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nÇa commence à sentir la
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1514416:2026-12-17@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261217T184500
 DTEND;TZID=Europe/Paris:20261217T204500
 SUMMARY:Late-night opening at the Cité de l'architecture
@@ -148,7 +123,7 @@ DESCRIPTION:Venue: 1 Pl. du Trocadéro et du 11 Novembre\, 75116 Paris\nRea
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1514955:2026-12-21@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261221T190000
 DTEND;TZID=Europe/Paris:20261221T220000
 SUMMARY:Movie Night: Le fantôme de l'Opéra
@@ -171,7 +146,7 @@ DESCRIPTION:Venue: Le Saint-Germain-des-Prés 22 rue Guillaume-Apollinaire\
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-290524@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261223T230000
 DTEND;TZID=Europe/Paris:20261224T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -188,7 +163,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUn aller simple pour Rio\
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14974@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20261230T230000
 DTEND;TZID=Europe/Paris:20261231T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -211,7 +186,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14238@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270106T230000
 DTEND;TZID=Europe/Paris:20270107T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -232,7 +207,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nVoyager à travers le mon
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287211@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270113T230000
 DTEND;TZID=Europe/Paris:20270114T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -255,7 +230,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14390@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270120T230000
 DTEND;TZID=Europe/Paris:20270121T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -278,7 +253,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285806@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270127T230000
 DTEND;TZID=Europe/Paris:20270128T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -294,7 +269,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nOlé ! Une soirée dédi
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-18@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270418T130000
 DTEND;TZID=Europe/Paris:20270418T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -322,7 +297,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-25@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270425T130000
 DTEND;TZID=Europe/Paris:20270425T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -350,7 +325,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-02@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270502T130000
 DTEND;TZID=Europe/Paris:20270502T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -378,7 +353,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-09@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270509T130000
 DTEND;TZID=Europe/Paris:20270509T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -406,7 +381,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-16@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270516T130000
 DTEND;TZID=Europe/Paris:20270516T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -434,7 +409,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-23@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270523T130000
 DTEND;TZID=Europe/Paris:20270523T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -462,7 +437,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-30@events-tracker
-DTSTAMP:20261211T055553Z
+DTSTAMP:20261212T055546Z
 DTSTART;TZID=Europe/Paris:20270530T130000
 DTEND;TZID=Europe/Paris:20270530T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
