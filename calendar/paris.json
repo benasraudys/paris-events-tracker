@@ -38,7 +38,7 @@
     ],
     "description": "Ça commence à sentir la fin… mais pas tout à fait. Avant la vraie dernière, on se retrouve pour une grosse soirée au au Café Oz. C’est la première des “goodbye parties”, celle où on commence à réaliser que l’aventure Erasmus touche bientôt à sa fin. Pas de discours, pas de larmes (pas encore) juste une belle excuse pour danser encore une fois avec tous ceux qu’on a croisés pendant ces mois de folie. Si t’as envie de profiter jusqu’au bout, c’est maintenant.",
     "image": "https://erasmusplace.com/wp-content/uploads/2025/08/ErasmusPLACE2025_bleu-.png",
-    "remote_modified": "2026-10-18T08:58:50"
+    "remote_modified": "2026-12-14T12:59:05"
   },
   {
     "source": "billetweb",
@@ -143,6 +143,27 @@
     "description": "Voyager à travers le monde en une soirée c’est possible !KISS MY ERASMUS, c'est le rendez-vous de tous les étudiants Erasmus, au pair, stagiaires de nationalité étrangère vivant à Paris et leurs amis…KISS MY ERASMUS Une soirée Erasmus qui te fait découvrir les 4 coins du monde en quelques pas de danse et des \"Chupitos/shooter\" pour briser ta timidité. Tu pourras porter fièrement les couleurs de ton pays grâce aux drapeaux distribués dès l’entrée.Côté musique on reste électro, RNB, Reggaeton, Pop, Disco, cette soirée c’est la tienne !",
     "image": "https://erasmusplace.com/wp-content/uploads/2025/07/kiss-9.jpg",
     "remote_modified": "2026-11-24T15:33:02"
+  },
+  {
+    "source": "erasmusplace",
+    "source_id": "287793",
+    "url": "https://erasmusplace.com/region/paris/evenements/erasmus-meet-and-speak-karaoke/",
+    "title": "Erasmus Meet and speak : Karaoke night",
+    "city": "Paris",
+    "venue": "Generator Hostel",
+    "start_date": "2027-01-11",
+    "start_time": "20:00",
+    "end_date": null,
+    "end_time": "00:30",
+    "price_text": "Gratuit",
+    "price_eur": 0.0,
+    "is_free": true,
+    "categories": [
+      "gratuit"
+    ],
+    "description": "Erasmus Meet & Speak t'accueille chaque lundi au Generator Paris !Retrouve-nous dans le bar du Generator pour une soirée conviviale où les rencontres se font naturellement autour d'une grande table, de jeux, d'un karaoké et de discussions avec des étudiants venus des quatre coins du monde.Une table, une langue : installe-toi où tu le souhaites, pratique une langue, découvre une nouvelle culture ou profite simplement d'une bonne conversation. Ici, le plus important est de rencontrer de nouvelles personnes et de partager un bon moment.Ouvert aux Erasmus, étudiants internationaux, au-pairs, voyageurs et Français.Que tu souhaites parler anglais, espagnol, italien, allemand, français ou simplement échanger avec des personnes du monde entier, tout le monde est le bienvenu.Au programme : discussions, jeux, karaoké, rencontres et une ambiance chaleureuse pour commencer la semaine de la meilleure façon possible.Que tu viennes d'arriver à Paris ou que tu y vives déjà, c'est le rendez-vous idéal pour élargir ton cercle d'amis, pratiquer les langues et vivre pleinement ton expérience internationale.",
+    "image": "https://erasmusplace.com/wp-content/uploads/2025/08/ErasmusPLACE2025_bleu-.png",
+    "remote_modified": "2026-12-14T12:08:22"
   },
   {
     "source": "erasmusplace",
