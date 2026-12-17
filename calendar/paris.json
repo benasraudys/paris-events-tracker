@@ -1,47 +1,6 @@
 [
   {
     "source": "billetweb",
-    "source_id": "1509566:2026-12-16",
-    "url": "https://www.billetweb.fr/christmas-windows-walk",
-    "title": "Christmas Windows Walk",
-    "city": "Paris",
-    "venue": "Église de la Madeleine, Place de la Madeleine, Paris, France",
-    "start_date": "2026-12-16",
-    "start_time": "19:00",
-    "end_date": "2026-12-16",
-    "end_time": "21:00",
-    "price_text": null,
-    "price_eur": null,
-    "is_free": null,
-    "categories": [],
-    "description": "Join ESN Paris for an evening Christmas Windows Photo Rallye through central Paris! You will team up in groups of three to explore festive holiday displays, iconic landmarks, and illuminated streets along a scenic walking route, completing photo challenges together before wrapping up at a pub. It is a great way to meet fellow international students, discover classic Paris spots lit up for winter, and have fun with a little friendly competition. No special photography gear is needed, just a charged phone and your creativity.",
-    "image": "https://www.billetweb.fr/event/150/1509566.jpg",
-    "remote_modified": null
-  },
-  {
-    "source": "erasmusplace",
-    "source_id": "285813",
-    "url": "https://erasmusplace.com/region/paris/evenements/kiss-my-erasmus-huge-farewell-party-161226/",
-    "title": "Kiss My Erasmus",
-    "city": "Paris",
-    "venue": "Café Oz Denfert",
-    "start_date": "2026-12-16",
-    "start_time": "23:00",
-    "end_date": null,
-    "end_time": "05:00",
-    "price_text": "Gratuit avant 00:30",
-    "price_eur": 0.0,
-    "is_free": true,
-    "categories": [
-      "gratuit",
-      "soirees"
-    ],
-    "description": "Ça commence à sentir la fin… mais pas tout à fait. Avant la vraie dernière, on se retrouve pour une grosse soirée au au Café Oz. C’est la première des “goodbye parties”, celle où on commence à réaliser que l’aventure Erasmus touche bientôt à sa fin. Pas de discours, pas de larmes (pas encore) juste une belle excuse pour danser encore une fois avec tous ceux qu’on a croisés pendant ces mois de folie. Si t’as envie de profiter jusqu’au bout, c’est maintenant.",
-    "image": "https://erasmusplace.com/wp-content/uploads/2025/08/ErasmusPLACE2025_bleu-.png",
-    "remote_modified": "2026-12-14T12:59:05"
-  },
-  {
-    "source": "billetweb",
     "source_id": "1514416:2026-12-17",
     "url": "https://www.billetweb.fr/nocturne-cite-de-larchitecture",
     "title": "Late-night opening at the Cité de l'architecture",
