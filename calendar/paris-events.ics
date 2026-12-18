@@ -23,26 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:billetweb-1514416:2026-12-17@events-tracker
-DTSTAMP:20261217T053642Z
-DTSTART;TZID=Europe/Paris:20261217T184500
-DTEND;TZID=Europe/Paris:20261217T204500
-SUMMARY:Late-night opening at the Cité de l'architecture
-LOCATION:1 Pl. du Trocadéro et du 11 Novembre\, 75116 Paris
-URL:https://www.billetweb.fr/nocturne-cite-de-larchitecture
-DESCRIPTION:Venue: 1 Pl. du Trocadéro et du 11 Novembre\, 75116 Paris\nRea
- dy for a night of culture\, discovery and architecture? Join us for a spec
- ial nocturnal visit at the Cité de l’Architecture et du Patrimoine (nea
- r the Trocadéro). - Discover different architectural styles\, from histor
- ic masterpieces to modern creations. - Travel through time and explore how
-  architecture has evolved across cultures and centuries. - FREE ENTRY for 
- EU residents under 25! Come along with us\, discover something new\, and e
- njoy a unique cultural experience in Paris! Don't miss this opportunity! S
- ee you there!\n\nhttps://www.billetweb.fr/nocturne-cite-de-larchitecture
-END:VEVENT
-BEGIN:VEVENT
 UID:billetweb-1514955:2026-12-21@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20261221T190000
 DTEND;TZID=Europe/Paris:20261221T220000
 SUMMARY:Movie Night: Le fantôme de l'Opéra
@@ -65,7 +47,7 @@ DESCRIPTION:Venue: Le Saint-Germain-des-Prés 22 rue Guillaume-Apollinaire\
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-290524@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20261223T230000
 DTEND;TZID=Europe/Paris:20261224T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -82,7 +64,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUn aller simple pour Rio\
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14974@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20261230T230000
 DTEND;TZID=Europe/Paris:20261231T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -105,7 +87,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14238@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270106T230000
 DTEND;TZID=Europe/Paris:20270107T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -126,7 +108,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nVoyager à travers le mon
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287793@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270111T200000
 DTEND;TZID=Europe/Paris:20270112T003000
 SUMMARY:Erasmus Meet and speak : Karaoke night - Free
@@ -155,7 +137,7 @@ DESCRIPTION:Price: Free\nVenue: Generator Hostel\nErasmus Meet & Speak t'ac
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287211@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270113T230000
 DTEND;TZID=Europe/Paris:20270114T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -178,7 +160,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14390@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270120T230000
 DTEND;TZID=Europe/Paris:20270121T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -201,7 +183,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285806@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270127T230000
 DTEND;TZID=Europe/Paris:20270128T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -217,7 +199,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nOlé ! Une soirée dédi
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-18@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270418T130000
 DTEND;TZID=Europe/Paris:20270418T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -245,7 +227,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-25@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270425T130000
 DTEND;TZID=Europe/Paris:20270425T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -273,7 +255,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-02@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270502T130000
 DTEND;TZID=Europe/Paris:20270502T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -301,7 +283,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-09@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270509T130000
 DTEND;TZID=Europe/Paris:20270509T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -329,7 +311,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-16@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270516T130000
 DTEND;TZID=Europe/Paris:20270516T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -357,7 +339,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-23@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270523T130000
 DTEND;TZID=Europe/Paris:20270523T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -385,7 +367,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-30@events-tracker
-DTSTAMP:20261217T053642Z
+DTSTAMP:20261218T055513Z
 DTSTART;TZID=Europe/Paris:20270530T130000
 DTEND;TZID=Europe/Paris:20270530T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
