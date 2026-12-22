@@ -23,31 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:billetweb-1514955:2026-12-21@events-tracker
-DTSTAMP:20261221T055415Z
-DTSTART;TZID=Europe/Paris:20261221T190000
-DTEND;TZID=Europe/Paris:20261221T220000
-SUMMARY:Movie Night: Le fantôme de l'Opéra
-LOCATION:Le Saint-Germain-des-Prés 22 rue Guillaume-Apollinaire\, Paris\, 
- France
-URL:https://www.billetweb.fr/movie-night-le-fantome-de-lopera
-DESCRIPTION:Venue: Le Saint-Germain-des-Prés 22 rue Guillaume-Apollinaire\
- , Paris\, France\nReady for a little mystery\, romance and Parisian magic?
-  Join us for a special cinema night in the heart of Paris to discover Le F
- antôme de l’Opéra (The Phantom of the Opera)! Set in present-day Paris
- \, the story follows Anastasia\, a young dancer who joins the prestigious 
- Paris Opera. As she prepares for a mysterious opera premiere\, strange acc
- idents\, unexpected encounters and a mysterious pianist lead her into a ca
- ptivating story where love and fantasy intertwine. The movie will be scree
- ned in French with English subtitles\, so everyone can enjoy the experienc
- e! Bring your friends\, meet fellow international students and enjoy a mag
- ical cinema experience together! Don't wait too long to book your ticket\,
-  as screenings can sell out quickly. See you at the movies!\n\nhttps://www
- .billetweb.fr/movie-night-le-fantome-de-lopera
-END:VEVENT
-BEGIN:VEVENT
 UID:erasmusplace-290524@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20261223T230000
 DTEND;TZID=Europe/Paris:20261224T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -64,7 +41,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUn aller simple pour Rio\
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14974@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20261230T230000
 DTEND;TZID=Europe/Paris:20261231T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -87,7 +64,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2007231095239@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20261231T220000
 DTEND;TZID=Europe/Paris:20270101T050000
 SUMMARY:NEW YEAR’S EVE 2027 IN PARIS – XXL ROOFTOP PARTY | EIFFEL TOWER
@@ -104,7 +81,7 @@ DESCRIPTION:Price: 49.99-1008.56 EUR\nVenue: TERMINAL 7\, 1 Place de la Por
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2007241574583@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20261231T220000
 DTEND;TZID=Europe/Paris:20270101T050000
 SUMMARY:NEW YEAR’S EVE 2027 IN PARIS – EYES WIDE SHUT MASQUERADE BALL -
@@ -120,7 +97,7 @@ DESCRIPTION:Price: 49.99-735.00 EUR\nVenue: LA COMPAGNIE 1837\, 1 Cour de R
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14238@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270106T230000
 DTEND;TZID=Europe/Paris:20270107T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -141,7 +118,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nVoyager à travers le mon
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287793@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270111T200000
 DTEND;TZID=Europe/Paris:20270112T003000
 SUMMARY:Erasmus Meet and speak : Karaoke night - Free
@@ -170,7 +147,7 @@ DESCRIPTION:Price: Free\nVenue: Generator Hostel\nErasmus Meet & Speak t'ac
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287211@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270113T230000
 DTEND;TZID=Europe/Paris:20270114T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -193,7 +170,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14390@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270120T230000
 DTEND;TZID=Europe/Paris:20270121T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -216,7 +193,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287240@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270122T230000
 DTEND;TZID=Europe/Paris:20270123T050000
 SUMMARY:Friday Erasmus Welcome party - Free
@@ -240,7 +217,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Châtelet\nTu connais les Kiss My
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-285806@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270127T230000
 DTEND;TZID=Europe/Paris:20270128T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -256,7 +233,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nOlé ! Une soirée dédi
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-18@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270418T130000
 DTEND;TZID=Europe/Paris:20270418T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -284,7 +261,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-25@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270425T130000
 DTEND;TZID=Europe/Paris:20270425T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -312,7 +289,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-02@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270502T130000
 DTEND;TZID=Europe/Paris:20270502T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -340,7 +317,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-09@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270509T130000
 DTEND;TZID=Europe/Paris:20270509T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -368,7 +345,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-16@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270516T130000
 DTEND;TZID=Europe/Paris:20270516T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -396,7 +373,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-23@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270523T130000
 DTEND;TZID=Europe/Paris:20270523T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -424,7 +401,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-30@events-tracker
-DTSTAMP:20261221T055415Z
+DTSTAMP:20261222T053427Z
 DTSTART;TZID=Europe/Paris:20270530T130000
 DTEND;TZID=Europe/Paris:20270530T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
