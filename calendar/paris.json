@@ -1,28 +1,6 @@
 [
   {
     "source": "erasmusplace",
-    "source_id": "290524",
-    "url": "https://erasmusplace.com/region/paris/evenements/kiss-my-erasmus-xmas-231226/",
-    "title": "Kiss My Erasmus",
-    "city": "Paris",
-    "venue": "Café Oz Denfert",
-    "start_date": "2026-12-23",
-    "start_time": "23:00",
-    "end_date": null,
-    "end_time": "05:00",
-    "price_text": "Gratuit avant 00:30",
-    "price_eur": 0.0,
-    "is_free": true,
-    "categories": [
-      "gratuit",
-      "soirees"
-    ],
-    "description": "Un aller simple pour Rio, ça te tente ? Ce soir, c’est le Brésil qui t’accueille avec ses rythmes, et son énergie folle. Attends-toi à danser, rire, chanter, et peut-être même découvrir quelques pas de samba... Les Brésiliens et Brésiliennes savent mettre de l’ambiance crois moi !",
-    "image": "https://erasmusplace.com/wp-content/uploads/2025/08/ErasmusPLACE2025_bleu-.png",
-    "remote_modified": "2026-10-17T11:57:49"
-  },
-  {
-    "source": "erasmusplace",
     "source_id": "14974",
     "url": "https://erasmusplace.com/region/paris/evenements/kiss-my-erasmus-flag-party-301226/",
     "title": "Kiss My Erasmus",
