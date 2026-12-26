@@ -144,6 +144,25 @@
     "remote_modified": "2026-11-24T15:34:02"
   },
   {
+    "source": "billetweb",
+    "source_id": "1522924:2027-01-17",
+    "url": "https://www.billetweb.fr/esn-sunday-run",
+    "title": "ESN Sunday Run",
+    "city": "Paris",
+    "venue": "Espl. de Villes, 75004 Paris",
+    "start_date": "2027-01-17",
+    "start_time": "16:00",
+    "end_date": null,
+    "end_time": null,
+    "price_text": null,
+    "price_eur": null,
+    "is_free": null,
+    "categories": [],
+    "description": "Join us for a Sunday afternoon run along the quais of Paris! We'll head north before making our way back, at a relaxed pace that allows us to chat and meet new people. Date: Sunday, 17 January 2027 Time: 3 PM Meeting point: Espl. de Villes, 75004 Paris Distance: Around 5 km Whether you're a regular runner or just getting started, all levels are welcome. No competition, just a run together! ⚠️ For insurance reasons, a valid ESNcard is mandatory to participate.",
+    "image": "https://www.billetweb.fr/event/150/1522924.jpg",
+    "remote_modified": null
+  },
+  {
     "source": "erasmusplace",
     "source_id": "14390",
     "url": "https://erasmusplace.com/region/paris/evenements/kiss-my-erasmus-italian-party-200127/",
@@ -186,6 +205,25 @@
     "description": "Tu connais les Kiss My Erasmus du mercredi au Café Oz Châtelet.C’est déjà la fête. Du monde, de la musique, des rencontres, une vraie ambiance Erasmus comme on les aime.Mais le vendredi 22 janvier (En plus c'est gratuit sur guest liste), on fait encore plus fort. Ce soir-là, c’est Erasmus Full Party. Un vendredi soir ! LA folie !Si tu viens le mercredi, tu sais déjà comment ça se passe.Mais là, imagine la même vibe… version vendredi soir.Les gens sortent plus, restent plus longtemps, viennent pour faire la fête à fond !Vendredi , ce n’est pas “un Kiss My Erasmus de plus”.C’est LE rendez-vous Erasmus du mois à Châtelet.Si tu hésites entre sortir ou rester chez toi ce vendredi-là,maintenant tu sais : c’est ici que tout les Erasmus se retrouvent....",
     "image": "https://erasmusplace.com/wp-content/uploads/2026/01/galerie-party-event-site-internet-Billetweb.jpg",
     "remote_modified": "2026-12-20T15:06:16"
+  },
+  {
+    "source": "billetweb",
+    "source_id": "1522923:2027-01-23",
+    "url": "https://www.billetweb.fr/improvisational-theater-class",
+    "title": "Improvisational Theater Class",
+    "city": "Paris",
+    "venue": "9 rue des Petites Écuries 75010 PARIS",
+    "start_date": "2027-01-23",
+    "start_time": "21:00",
+    "end_date": null,
+    "end_time": null,
+    "price_text": null,
+    "price_eur": null,
+    "is_free": null,
+    "categories": [],
+    "description": "Paris is a city of theatre ????, and now it's your turn to take the stage! Introvert or extrovert, we all have something to gain from stepping into a character's shoes. Come let go, laugh and discover a new side of yourself at our introductory improv session.",
+    "image": "https://www.billetweb.fr/event/150/1522923.jpg",
+    "remote_modified": null
   },
   {
     "source": "erasmusplace",

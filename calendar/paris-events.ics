@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:erasmusplace-14974@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20261230T230000
 DTEND;TZID=Europe/Paris:20261231T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -47,7 +47,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2007231095239@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20261231T220000
 DTEND;TZID=Europe/Paris:20270101T050000
 SUMMARY:NEW YEAR’S EVE 2027 IN PARIS – XXL ROOFTOP PARTY | EIFFEL TOWER
@@ -64,7 +64,7 @@ DESCRIPTION:Price: 49.99-1008.56 EUR\nVenue: TERMINAL 7\, 1 Place de la Por
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2007241574583@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20261231T220000
 DTEND;TZID=Europe/Paris:20270101T050000
 SUMMARY:NEW YEAR’S EVE 2027 IN PARIS – EYES WIDE SHUT MASQUERADE BALL -
@@ -80,7 +80,7 @@ DESCRIPTION:Price: 49.99-735.00 EUR\nVenue: LA COMPAGNIE 1837\, 1 Cour de R
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2007884227776@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20261231T220000
 DTEND;TZID=Europe/Paris:20270101T050000
 SUMMARY:Famous New Year Yoyo - Palais De Tokyo The Big Party 2027 - 44.99-1
@@ -97,7 +97,7 @@ DESCRIPTION:Price: 44.99-1067.19 EUR\nVenue: Palais de Tokyo\, 13 avenue du
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-14238@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270106T230000
 DTEND;TZID=Europe/Paris:20270107T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -118,7 +118,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nVoyager à travers le mon
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287793@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270111T200000
 DTEND;TZID=Europe/Paris:20270112T003000
 SUMMARY:Erasmus Meet and speak : Karaoke night - Free
@@ -147,7 +147,7 @@ DESCRIPTION:Price: Free\nVenue: Generator Hostel\nErasmus Meet & Speak t'ac
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287211@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270113T230000
 DTEND;TZID=Europe/Paris:20270114T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -169,8 +169,25 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nUne soirée pour afficher
  gion/paris/evenements/kiss-my-erasmus-flag-party-130127/
 END:VEVENT
 BEGIN:VEVENT
+UID:billetweb-1522924:2027-01-17@events-tracker
+DTSTAMP:20261226T121547Z
+DTSTART;TZID=Europe/Paris:20270117T160000
+DTEND;TZID=Europe/Paris:20270117T180000
+SUMMARY:ESN Sunday Run
+LOCATION:Espl. de Villes\, 75004 Paris
+URL:https://www.billetweb.fr/esn-sunday-run
+DESCRIPTION:Venue: Espl. de Villes\, 75004 Paris\nJoin us for a Sunday afte
+ rnoon run along the quais of Paris! We'll head north before making our way
+  back\, at a relaxed pace that allows us to chat and meet new people. Date
+ : Sunday\, 17 January 2027 Time: 3 PM Meeting point: Espl. de Villes\, 750
+ 04 Paris Distance: Around 5 km Whether you're a regular runner or just get
+ ting started\, all levels are welcome. No competition\, just a run togethe
+ r! ⚠️ For insurance reasons\, a valid ESNcard is mandatory to particip
+ ate.\n\nhttps://www.billetweb.fr/esn-sunday-run
+END:VEVENT
+BEGIN:VEVENT
 UID:erasmusplace-14390@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270120T230000
 DTEND;TZID=Europe/Paris:20270121T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -193,7 +210,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nDirection l’Italie pour
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmusplace-287240@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270122T230000
 DTEND;TZID=Europe/Paris:20270123T050000
 SUMMARY:Friday Erasmus Welcome party - Free
@@ -216,8 +233,23 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Châtelet\nTu connais les Kiss My
  paris/evenements/erasmus-friday-e-fr220127/
 END:VEVENT
 BEGIN:VEVENT
+UID:billetweb-1522923:2027-01-23@events-tracker
+DTSTAMP:20261226T121547Z
+DTSTART;TZID=Europe/Paris:20270123T210000
+DTEND;TZID=Europe/Paris:20270123T230000
+SUMMARY:Improvisational Theater Class
+LOCATION:9 rue des Petites Écuries 75010 PARIS
+URL:https://www.billetweb.fr/improvisational-theater-class
+DESCRIPTION:Venue: 9 rue des Petites Écuries 75010 PARIS\nParis is a city 
+ of theatre ????\, and now it's your turn to take the stage! Introvert or e
+ xtrovert\, we all have something to gain from stepping into a character's 
+ shoes. Come let go\, laugh and discover a new side of yourself at our intr
+ oductory improv session.\n\nhttps://www.billetweb.fr/improvisational-theat
+ er-class
+END:VEVENT
+BEGIN:VEVENT
 UID:erasmusplace-285806@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270127T230000
 DTEND;TZID=Europe/Paris:20270128T050000
 SUMMARY:Kiss My Erasmus - Free
@@ -233,7 +265,7 @@ DESCRIPTION:Price: Free\nVenue: Café Oz Denfert\nOlé ! Une soirée dédi
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-18@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270418T130000
 DTEND;TZID=Europe/Paris:20270418T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -261,7 +293,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-04-25@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270425T130000
 DTEND;TZID=Europe/Paris:20270425T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -289,7 +321,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-02@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270502T130000
 DTEND;TZID=Europe/Paris:20270502T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -317,7 +349,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-09@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270509T130000
 DTEND;TZID=Europe/Paris:20270509T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -345,7 +377,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-16@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270516T130000
 DTEND;TZID=Europe/Paris:20270516T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -373,7 +405,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-23@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270523T130000
 DTEND;TZID=Europe/Paris:20270523T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
@@ -401,7 +433,7 @@ DESCRIPTION:Venue: 4 Quai Saint-Bernard\, 75005 Paris\, France\nENGLISH BEL
 END:VEVENT
 BEGIN:VEVENT
 UID:billetweb-1435784:2027-05-30@events-tracker
-DTSTAMP:20261225T121849Z
+DTSTAMP:20261226T121547Z
 DTSTART;TZID=Europe/Paris:20270530T130000
 DTEND;TZID=Europe/Paris:20270530T170000
 SUMMARY:Celine on the Seine - The Tribute Cruise Experience
